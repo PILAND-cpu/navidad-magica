@@ -3,10 +3,10 @@ import Card from '../components/Card.jsx'
 export default function Inicio() {
   return (
     <section>
-      <h2>¡Bienvenido a la Navidad! 🎅</h2>
+      <h2>¡Ya llego a la Navidad!</h2>
       <p>
-        Este sitio celebra la época más especial del año. Recorre el menú para ver
-        el carrusel, la galería, armar tu lista de deseos y descubrir ideas para la
+        Este sitio celebra la epoca mas especial del año. Recorre el menu para ver
+        el carrusel, la galeria, armar tu lista de deseos y descubrir ideas para la
         cena navideña.
       </p>
       <div className="fila-cards">

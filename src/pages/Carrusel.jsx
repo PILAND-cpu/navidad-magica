@@ -2,9 +2,9 @@ import { useEffect, useRef } from 'react'
 import { Carousel } from 'bootstrap'
 
 const slides = [
-  { img: '/img/arbol.webp', titulo: 'El árbol', texto: 'El centro de toda casa navideña.' },
-  { img: '/img/munieco.jpg', titulo: 'Muñeco de nieve', texto: 'El invitado más frío y simpático.' },
-  { img: '/img/campana.webp', titulo: 'Campanas', texto: 'Su sonido anuncia que llegó la Navidad.' },
+  { img: '/img/arbol.webp', titulo: 'El arbol', texto: 'El centro de toda casa navideña.' },
+  { img: '/img/munieco.jpg', titulo: 'Muñeco de nieve', texto: 'El invitado mas frio y simpatico.' },
+  { img: '/img/campana.webp', titulo: 'Campanas', texto: 'Su sonido anuncia que llego la Navidad.' },
 ]
 
 export default function Carrusel() {

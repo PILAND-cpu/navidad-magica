@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  background: #fff7f0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.layout {
+  max-width: 1100px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.titulos {
+  background: #b71c1c;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+.titulos h1 { margin: 0; font-size: 2.2rem; }
+.titulos p { margin: 0.3rem 0 0; opacity: 0.9; }
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: #1b5e20;
+}
+.menu-link {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.8rem 1.2rem;
+  font-weight: 600;
+}
+.menu-link:hover { background: #2e7d32; color: #fff; }
+.menu-link.activo { background: #b71c1c; }
+
+.cuerpo { display: flex; flex: 1; }
+.contenido { flex: 3; padding: 1.5rem; }
+.redes {
+  flex: 1;
+  background: #fdecea;
+  padding: 1.5rem 1rem;
+  border-left: 2px dashed #b71c1c;
+}
+.redes ul { list-style: none; padding: 0; margin: 0; }
+.redes li { margin-bottom: 0.7rem; }
+.redes a { text-decoration: none; color: #b71c1c; font-weight: 600; }
+.redes a:hover { text-decoration: underline; }
+
+.footer {
+  background: #b71c1c;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+.footer p { margin: 0; }
+
+.fila-cards { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }
+.tarjeta {
+  flex: 1 1 220px;
+  border: 2px solid #1b5e20;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+.tarjeta-img { width: 100%; display: block; }
+.tarjeta-cuerpo { padding: 1rem; }
+.tarjeta-cuerpo h3 { color: #b71c1c; font-size: 1.2rem; }
+.tarjeta-boton {
+  display: inline-block;
+  background: #1b5e20;
+  color: #fff;
+  border-radius: 20px;
+  padding: 0.3rem 0.9rem;
+  font-size: 0.9rem;
+}
+
+.grilla {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.grilla-item { margin: 0; text-align: center; }
+.grilla-item img {
+  width: 100%;
+  border-radius: 10px;
+  border: 3px solid #b71c1c;
+  transition: transform 0.2s;
+}
+.grilla-item img:hover { transform: scale(1.05); }
+
+@media (max-width: 768px) {
+  .cuerpo { flex-direction: column; }
+  .redes { border-left: none; border-top: 2px dashed #b71c1c; }
+  .grilla { grid-template-columns: repeat(2, 1fr); }
+}
+
+.carousel-item img {
+  height: 600px;
+  object-fit: cover;
+}
+
+.grilla-item img {
+  height: 250px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.tarjeta-img {
+  height: 180px;
+  object-fit: cover;
+}
